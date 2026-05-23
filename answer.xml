@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Response>
+    <Speak voice="Polly.Joanna" language="en-US">Hello Srinivas. This is a test call placed through the Plivo CLI. The call routing is working correctly. Goodbye.</Speak>
+</Response>
